@@ -10,3 +10,5 @@ Android SDK tools Platform-Tools 29.0.1<br>
 Android SDK tools 26.1.1<br><br>
 
 JDK java version "9.0.1"<br>
+
+(リモートリポジトリのandroid_testでテスト用ビルドを作成しているので確認お願いします)
